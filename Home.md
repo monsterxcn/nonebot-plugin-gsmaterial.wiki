@@ -1,0 +1,7 @@
+Welcome to the nonebot-plugin-gsmaterial wiki!
+
+
+（粘贴 README.md 图片以获取链接
+
+
+![result](https://user-images.githubusercontent.com/22407052/188147520-b49eb450-b0e2-4982-b9f5-6f0673da4021.png)
