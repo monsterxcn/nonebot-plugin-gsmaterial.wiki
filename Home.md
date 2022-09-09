@@ -5,3 +5,6 @@ Welcome to the nonebot-plugin-gsmaterial wiki!
 
 
 ![result](https://user-images.githubusercontent.com/22407052/188147520-b49eb450-b0e2-4982-b9f5-6f0673da4021.png)
+
+
+![weekly](https://user-images.githubusercontent.com/22407052/189299885-0863eedf-26f5-4a09-80fb-10726e89c2e9.png)
