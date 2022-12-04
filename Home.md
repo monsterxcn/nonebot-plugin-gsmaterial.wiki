@@ -17,3 +17,12 @@ Welcome to the nonebot-plugin-gsmaterial wiki!
 
 
 ![weekly new new](https://user-images.githubusercontent.com/22407052/200097973-5d3f886b-e0a9-4cbd-a75b-c0f348c3c9aa.PNG)
+
+
+![daily 3 all](https://user-images.githubusercontent.com/22407052/205484996-0e2ae9ff-ceed-439d-bfff-4ab8eac03d34.jpg)
+
+![weekly all](https://user-images.githubusercontent.com/22407052/205485008-edaf71c9-5792-4220-aed1-b7fd2e8e7d10.jpg)
+
+![calc](https://user-images.githubusercontent.com/22407052/205485052-688953df-1609-467c-b106-dafc32a79bb7.png)
+
+
