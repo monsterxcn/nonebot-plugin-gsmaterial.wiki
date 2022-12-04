@@ -25,4 +25,5 @@ Welcome to the nonebot-plugin-gsmaterial wiki!
 
 ![calc](https://user-images.githubusercontent.com/22407052/205485052-688953df-1609-467c-b106-dafc32a79bb7.png)
 
+![calc weapon](https://user-images.githubusercontent.com/22407052/205486180-25706def-8f23-4305-a2b6-5cb1056b5d2e.png)
 
