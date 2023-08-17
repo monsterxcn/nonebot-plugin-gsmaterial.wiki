@@ -31,3 +31,16 @@ Welcome to the nonebot-plugin-gsmaterial wiki!
 ![weekly all](https://user-images.githubusercontent.com/22407052/222161368-ac5b7c34-9583-47ec-82ef-6447273770e6.jpg)
 
 ![daily 3 all](https://user-images.githubusercontent.com/22407052/222161789-a9b09aaa-0ec3-4b1e-ba2b-3d7107f1f9d4.jpg)
+
+
+
+<details><summary><center><i>效果预览</i></center></summary></br>
+
+
+| ![daily 1 avatar](https://github.com/monsterxcn/nonebot-plugin-gsmaterial/assets/22407052/24b343b6-838a-4976-8566-fc14124cc5dd) | ![daily 2 weapon](https://github.com/monsterxcn/nonebot-plugin-gsmaterial/assets/22407052/ef9a9871-1b28-45dc-b52f-02872a319de7) | ![weekly 阿佩普的绿洲守望者](https://github.com/monsterxcn/nonebot-plugin-gsmaterial/assets/22407052/fd90b333-90e6-4d34-9523-1b991eb51945) | ![clac 林尼](https://github.com/monsterxcn/nonebot-plugin-gsmaterial/assets/22407052/2db48921-0dfa-453f-90b3-82d83af1238b) |
+|:--:|:--:|:--:|:--:|
+
+
+</details>
+
+
