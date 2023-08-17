@@ -41,6 +41,9 @@ Welcome to the nonebot-plugin-gsmaterial wiki!
 |:--:|:--:|:--:|:--:|
 
 
+![weekly all](https://github.com/monsterxcn/nonebot-plugin-gsmaterial/assets/22407052/952979c8-7c05-4ee5-b065-4ff43069a716)
+
+
 </details>
 
 
